@@ -1,5 +1,5 @@
 Welcome to the VidSnap wiki!
-# Google policy violations :
+# Google policy violations 
 ***
  VidSnap violates 3 policies of Google Play Store
 
