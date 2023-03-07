@@ -57,3 +57,6 @@ Here is the template of the Remote config JSON
 }
 
 ```
+
+## FCM
+This project uses `Firebase Notification messages` on of the FCM feature to send notifications while the update is delivered to the APP
